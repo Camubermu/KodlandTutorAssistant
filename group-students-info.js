@@ -437,18 +437,6 @@ const UI_STRINGS = {
     pl: '💬 Pokaż przycisk "Link do grupy WhatsApp"',
     pt: '💬 Mostrar botão "Link do grupo do WhatsApp"'
   },
-  settingShowAttendance: {
-    es: '✅ Mostrar botón "Tomar asistencia"',
-    en: '✅ Show the "Take attendance" button',
-    ar: '✅ إظهار زر "تسجيل الحضور"',
-    ru: '✅ Показать кнопку "Отметить посещаемость"',
-    fr: '✅ Afficher le bouton "Prendre les présences"',
-    tr: '✅ "Yoklama al" düğmesini göster',
-    id: '✅ Tampilkan tombol "Ambil absensi"',
-    it: '✅ Mostra il pulsante "Registra presenze"',
-    pl: '✅ Pokaż przycisk "Zaznacz obecność"',
-    pt: '✅ Mostrar botão "Registrar presença"'
-  },
   settingShowAbsence: {
     es: '⏰ Mostrar botón "Falta a clase" (por estudiante)',
     en: '⏰ Show the "Class absence" button (per student)',
@@ -514,6 +502,18 @@ const UI_STRINGS = {
     fr: 'Nom du professeur :', tr: 'Öğretmen adı:', id: 'Nama tutor:', it: 'Nome del tutor:',
     pl: 'Imię nauczyciela:', pt: 'Nome do tutor:'
   },
+  settingTutorNameHelp: {
+    es: 'Se toma solo de tu perfil de BackOffice. Cámbialo únicamente si quieres firmar los mensajes de otra forma; si lo borras, vuelve al de tu perfil.',
+    en: 'Taken automatically from your BackOffice profile. Change it only if you want to sign messages differently; clear it to go back to your profile name.',
+    ar: 'يُؤخذ تلقائياً من ملفك في BackOffice. غيّره فقط إذا أردت توقيع الرسائل باسم آخر؛ وإذا حذفته يعود اسم ملفك.',
+    ru: 'Берётся автоматически из вашего профиля BackOffice. Меняйте, только если хотите подписывать сообщения иначе; если очистить поле, вернётся имя из профиля.',
+    fr: 'Repris automatiquement de votre profil BackOffice. Modifiez-le seulement pour signer autrement ; videz le champ pour revenir au nom du profil.',
+    tr: 'BackOffice profilinizden otomatik alınır. Yalnızca mesajları farklı imzalamak isterseniz değiştirin; silerseniz profilinizdeki ada döner.',
+    id: 'Diambil otomatis dari profil BackOffice Anda. Ubah hanya jika ingin menandatangani pesan dengan nama lain; kosongkan untuk kembali ke nama profil.',
+    it: 'Preso automaticamente dal tuo profilo BackOffice. Cambialo solo se vuoi firmare i messaggi in altro modo; se lo cancelli, torna quello del profilo.',
+    pl: 'Pobierane automatycznie z profilu BackOffice. Zmień tylko, jeśli chcesz inaczej podpisywać wiadomości; po wyczyszczeniu wróci imię z profilu.',
+    pt: 'Obtido automaticamente do seu perfil do BackOffice. Altere só se quiser assinar as mensagens de outra forma; se apagar, volta ao nome do perfil.'
+  },
   settingGroqApiKey: {
     es: 'Clave de IA (Groq) para comentarios:', en: 'AI (Groq) key for comments:',
     ar: 'مفتاح الذكاء الاصطناعي (Groq) للتعليقات:', ru: 'Ключ ИИ (Groq) для комментариев:',
@@ -532,50 +532,6 @@ const UI_STRINGS = {
     it: 'Facoltativo, solo per il pulsante "Correggi e commenta (IA)":<br>1) Vai su <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">console.groq.com/keys</a> e accedi (gratis, senza carta).<br>2) Clicca "Create API Key" e copia la chiave (inizia con gsk_...).<br>3) Incollala sopra e salva.',
     pl: 'Opcjonalne, tylko dla przycisku „Oceń i skomentuj (AI)”:<br>1) Wejdź na <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">console.groq.com/keys</a> i zaloguj się (bezpłatnie, bez karty).<br>2) Kliknij „Create API Key” i skopiuj klucz (zaczyna się od gsk_...).<br>3) Wklej go powyżej i zapisz.',
     pt: 'Opcional, apenas para o botão "Corrigir e comentar (IA)":<br>1) Acesse <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">console.groq.com/keys</a> e faça login (grátis, sem cartão).<br>2) Clique em "Create API Key" e copie a chave (começa com gsk_...).<br>3) Cole-a acima e salve.'
-  },
-  allGroupsAskTeacherId: {
-    es: 'No pude detectar tu ID de tutor automáticamente. Escríbelo (es el número que aparece en la dirección de tu perfil del BO):',
-    en: "Couldn't detect your tutor ID automatically. Type it in (it's the number shown in your BO profile's address):",
-    ar: 'تعذّر اكتشاف رقم المعلّم تلقائيًا. اكتبه (هو الرقم الظاهر في عنوان صفحة ملفك في BO):',
-    ru: 'Не удалось определить ваш ID преподавателя автоматически. Введите его (это номер в адресе вашего профиля в BO):',
-    fr: "Impossible de détecter automatiquement ton ID de tuteur. Saisis-le (c'est le numéro dans l'adresse de ton profil BO) :",
-    tr: 'Öğretmen ID\'niz otomatik algılanamadı. Elle yazın (BO profilinizin adresinde görünen sayı):',
-    id: 'Tidak dapat mendeteksi ID tutor secara otomatis. Ketik secara manual (angka yang muncul di alamat profil BO Anda):',
-    it: 'Non sono riuscito a rilevare automaticamente il tuo ID tutor. Scrivilo (è il numero nell\'indirizzo del tuo profilo BO):',
-    pl: 'Nie udało się automatycznie wykryć Twojego ID nauczyciela. Wpisz je (to numer widoczny w adresie Twojego profilu BO):',
-    pt: 'Não consegui detectar seu ID de tutor automaticamente. Digite-o (é o número que aparece no endereço do seu perfil no BO):'
-  },
-  settingCalendarTitle: {
-    es: '📅 Google Calendar (opcional)', en: '📅 Google Calendar (optional)', ar: '📅 تقويم Google (اختياري)',
-    ru: '📅 Google Календарь (необязательно)', fr: '📅 Google Agenda (facultatif)', tr: '📅 Google Takvim (isteğe bağlı)',
-    id: '📅 Google Kalender (opsional)', it: '📅 Google Calendar (facoltativo)', pl: '📅 Kalendarz Google (opcjonalnie)',
-    pt: '📅 Google Agenda (opcional)'
-  },
-  settingCalendarHelp: {
-    es: 'Agrega tus clases a TU calendario de Google automáticamente (solo el nombre del grupo y el horario — nada de alumnos), con aviso 1 hora antes. Requiere crear un pequeño script gratis en tu cuenta de Google, una sola vez: sigue <code>calendario-google/PASOS.md</code> en el repo. Pega aquí la URL que te da el último paso.',
-    en: 'Automatically adds your classes to YOUR Google calendar (just the group name and time — no student data), with a reminder 1 hour before. Requires creating a small free script in your own Google account, once: follow <code>calendario-google/PASOS.md</code> in the repo. Paste the URL from the last step here.',
-    ar: 'يضيف حصصك تلقائيًا إلى تقويم Google الخاص بك (فقط اسم المجموعة والوقت، بلا بيانات طلاب)، مع تنبيه قبل ساعة. يتطلب إنشاء سكربت صغير مجاني في حسابك في Google مرة واحدة: اتبع <code>calendario-google/PASOS.md</code> في المستودع. الصق هنا الرابط من الخطوة الأخيرة.',
-    ru: 'Автоматически добавляет твои занятия в ТВОЙ календарь Google (только название группы и время — без данных об учениках), с напоминанием за 1 час. Нужно один раз создать небольшой бесплатный скрипт в своём аккаунте Google: следуй <code>calendario-google/PASOS.md</code> в репозитории. Вставь сюда ссылку с последнего шага.',
-    fr: "Ajoute automatiquement tes cours à TON agenda Google (juste le nom du groupe et l'horaire — aucune donnée d'élève), avec un rappel 1 heure avant. Nécessite de créer une seule fois un petit script gratuit sur ton compte Google : suis <code>calendario-google/PASOS.md</code> dans le dépôt. Colle ici l'URL de la dernière étape.",
-    tr: 'Derslerini otomatik olarak KENDİ Google takvimine ekler (sadece grup adı ve saat — öğrenci verisi yok), 1 saat önceden hatırlatma ile. Google hesabınızda bir kez küçük ücretsiz bir script oluşturmanız gerekir: depodaki <code>calendario-google/PASOS.md</code> dosyasını izleyin. Son adımdaki URL\'yi buraya yapıştırın.',
-    id: 'Menambahkan kelasmu secara otomatis ke kalender Google MILIKMU (hanya nama grup dan waktu — tanpa data siswa), dengan pengingat 1 jam sebelumnya. Perlu membuat skrip kecil gratis di akun Google-mu sendiri, sekali saja: ikuti <code>calendario-google/PASOS.md</code> di repo. Tempel URL dari langkah terakhir di sini.',
-    it: 'Aggiunge automaticamente le tue lezioni al TUO calendario Google (solo nome del gruppo e orario — nessun dato sugli studenti), con promemoria 1 ora prima. Richiede di creare uno piccolo script gratuito nel tuo account Google, una sola volta: segui <code>calendario-google/PASOS.md</code> nel repository. Incolla qui l\'URL dell\'ultimo passaggio.',
-    pl: 'Automatycznie dodaje Twoje zajęcia do TWOJEGO kalendarza Google (tylko nazwa grupy i godzina — bez danych uczniów), z przypomnieniem godzinę wcześniej. Wymaga jednorazowego utworzenia małego, darmowego skryptu na Twoim koncie Google: postępuj zgodnie z <code>calendario-google/PASOS.md</code> w repozytorium. Wklej tutaj adres URL z ostatniego kroku.',
-    pt: 'Adiciona suas aulas automaticamente ao SEU calendário do Google (só o nome do grupo e o horário — nenhum dado de aluno), com aviso 1 hora antes. Requer criar um pequeno script grátis na sua própria conta do Google, uma única vez: siga <code>calendario-google/PASOS.md</code> no repositório. Cole aqui a URL do último passo.'
-  },
-  settingCalendarUrl: {
-    es: 'URL de tu aplicación web (termina en /exec):', en: 'Your web app URL (ends in /exec):',
-    ar: 'رابط تطبيق الويب الخاص بك (ينتهي بـ /exec):', ru: 'URL твоего веб-приложения (заканчивается на /exec):',
-    fr: 'URL de ton application web (se termine par /exec) :', tr: 'Web uygulaması URL\'niz (/exec ile biter):',
-    id: 'URL aplikasi web Anda (diakhiri /exec):', it: 'URL della tua app web (termina con /exec):',
-    pl: 'Adres URL Twojej aplikacji internetowej (kończy się na /exec):', pt: 'URL do seu aplicativo da web (termina em /exec):'
-  },
-  settingCalendarKey: {
-    es: 'Tu clave (pégala en el script):', en: 'Your key (paste it into the script):',
-    ar: 'مفتاحك (الصقه في السكربت):', ru: 'Твой ключ (вставь его в скрипт):',
-    fr: 'Ta clé (colle-la dans le script) :', tr: 'Anahtarınız (betiğe yapıştırın):',
-    id: 'Kunci Anda (tempel ke dalam skrip):', it: 'La tua chiave (incollala nello script):',
-    pl: 'Twój klucz (wklej go do skryptu):', pt: 'Sua chave (cole no script):'
   },
   settingLanguage: {
     es: 'Idioma de la interfaz y los mensajes:',
@@ -836,94 +792,6 @@ const UI_STRINGS = {
   },
 
 
-  attendanceButton: {
-    es: '✅ Tomar asistencia', en: '✅ Take attendance', ar: '✅ تسجيل الحضور', ru: '✅ Отметить посещаемость',
-    fr: '✅ Prendre les présences', tr: '✅ Yoklama al', id: '✅ Ambil absensi', it: '✅ Registra presenze',
-    pl: '✅ Zaznacz obecność', pt: '✅ Registrar presença'
-  },
-  attendanceTooltip: {
-    es: 'Marca a TODOS los estudiantes como "Asistió". Luego puedes ajustar a mano los que faltaron.',
-    en: 'Mark ALL students as "Attended". You can then fix the absentees by hand.',
-    ar: 'وضع علامة "حاضر" لجميع الطلاب. يمكنك بعدها تعديل الغائبين يدوياً.',
-    ru: 'Отметить ВСЕХ студентов как "Присутствовал". Затем вы можете вручную исправить отсутствующих.',
-    fr: 'Marquer TOUS les élèves comme "Présent". Vous pourrez ensuite corriger les absents manuellement.',
-    tr: 'TÜM öğrencileri "Katıldı" olarak işaretle. Daha sonra devamsızları elle düzeltebilirsin.',
-    id: 'Tandai SEMUA siswa sebagai "Hadir". Anda dapat memperbaiki yang tidak hadir secara manual nanti.',
-    it: 'Segna TUTTI gli studenti come "Presente". Potrai poi correggere manualmente gli assenti.',
-    pl: 'Oznacz WSZYSTKICH uczniów jako "Obecny". Następnie możesz ręcznie poprawić nieobecnych.',
-    pt: 'Marcar TODOS os alunos como "Presente". Depois você pode ajustar manualmente os ausentes.'
-  },
-  attendanceConfirm: {
-    es: '¿Marcar a TODOS los estudiantes visibles como "Asistió"?\n\nDespués puedes cambiar manualmente (clic derecho sobre el número de la lección) a los que hayan faltado.',
-    en: 'Mark ALL visible students as "Attended"?\n\nYou can then change the absentees manually (right-click on the lesson number).',
-    ar: 'هل تريد وضع علامة "حاضر" لجميع الطلاب الظاهرين؟\n\nيمكنك بعد ذلك تغيير حالة الغائبين يدوياً (بالنقر بالزر الأيمن على رقم الدرس).',
-    ru: 'Отметить ВСЕХ видимых студентов как "Присутствовал"?\n\nПосле этого вы можете вручную изменить статус отсутствующих (правый клик по номеру урока).',
-    fr: 'Marquer TOUS les élèves visibles comme "Présent" ?\n\nVous pourrez ensuite modifier manuellement les absents (clic droit sur le numéro de la leçon).',
-    tr: 'Görünen TÜM öğrenciler "Katıldı" olarak işaretlensin mi?\n\nDaha sonra devamsız olanları elle değiştirebilirsin (ders numarasına sağ tıklayarak).',
-    id: 'Tandai SEMUA siswa yang terlihat sebagai "Hadir"?\n\nAnda kemudian dapat mengubah status yang tidak hadir secara manual (klik kanan pada nomor pelajaran).',
-    it: 'Segnare TUTTI gli studenti visibili come "Presente"?\n\nPotrai poi modificare manualmente gli assenti (clic destro sul numero della lezione).',
-    pl: 'Oznaczyć WSZYSTKICH widocznych uczniów jako "Obecny"?\n\nNastępnie możesz ręcznie zmienić status nieobecnych (kliknięcie prawym przyciskiem na numer lekcji).',
-    pt: 'Marcar TODOS os alunos visíveis como "Presente"?\n\nDepois você pode alterar manualmente os ausentes (clique com o botão direito no número da aula).'
-  },
-  attendanceMarking: {
-    es: '⏳ Marcando...', en: '⏳ Marking...', ar: '⏳ جارٍ التسجيل...', ru: '⏳ Отмечаем...',
-    fr: '⏳ Marquage...', tr: '⏳ İşaretleniyor...', id: '⏳ Menandai...', it: '⏳ Registrazione...',
-    pl: '⏳ Zaznaczanie...', pt: '⏳ Marcando...'
-  },
-  attendanceNoChips: {
-    es: 'No se encontró ningún chip resaltado (lección actual) en la página. Revisa la consola.',
-    en: 'No highlighted lesson chip (current lesson) found on the page. Check the console.',
-    ar: 'لم يتم العثور على أي درس مُميَّز (الدرس الحالي) في الصفحة. راجع وحدة تحكّم المتصفح.',
-    ru: 'На странице не найден выделенный урок (текущий урок). Проверьте консоль браузера.',
-    fr: 'Aucune leçon en cours mise en évidence trouvée sur la page. Vérifiez la console.',
-    tr: 'Sayfada vurgulanmış bir ders (mevcut ders) bulunamadı. Konsolu kontrol edin.',
-    id: 'Tidak ditemukan chip pelajaran yang disorot (pelajaran saat ini) di halaman. Periksa konsol browser.',
-    it: 'Nessuna lezione evidenziata (lezione attuale) trovata nella pagina. Controlla la console.',
-    pl: 'Nie znaleziono podświetlonej lekcji (bieżącej lekcji) na stronie. Sprawdź konsolę.',
-    pt: 'Nenhuma aula destacada (aula atual) encontrada na página. Verifique o console.'
-  },
-  attendanceSummary: {
-    es: ({ ok, skipped, failed }) =>
-      `Asistencia marcada: ${ok} ok` +
-      (skipped.length > 0 ? `, ${skipped.length} omitidos (no inscritos)` : '') +
-      (failed.length > 0 ? `, ${failed.length} fallaron (revisa la consola): ${failed.join(', ')}` : ''),
-    en: ({ ok, skipped, failed }) =>
-      `Attendance marked: ${ok} ok` +
-      (skipped.length > 0 ? `, ${skipped.length} skipped (not enrolled)` : '') +
-      (failed.length > 0 ? `, ${failed.length} failed (check the console): ${failed.join(', ')}` : ''),
-    ar: ({ ok, skipped, failed }) =>
-      `تم تسجيل الحضور: ${ok} بنجاح` +
-      (skipped.length > 0 ? `، وتم تخطّي ${skipped.length} (غير مسجّلين)` : '') +
-      (failed.length > 0 ? `، وفشل ${failed.length} (راجع وحدة تحكّم المتصفح): ${failed.join('، ')}` : ''),
-    ru: ({ ok, skipped, failed }) =>
-      `Посещаемость отмечена: ${ok} успешно` +
-      (skipped.length > 0 ? `, пропущено ${skipped.length} (не записаны)` : '') +
-      (failed.length > 0 ? `, не удалось ${failed.length} (проверьте консоль): ${failed.join(', ')}` : ''),
-    fr: ({ ok, skipped, failed }) =>
-      `Présences enregistrées : ${ok} réussies` +
-      (skipped.length > 0 ? `, ${skipped.length} ignorées (non inscrits)` : '') +
-      (failed.length > 0 ? `, ${failed.length} échouées (vérifiez la console) : ${failed.join(', ')}` : ''),
-    tr: ({ ok, skipped, failed }) =>
-      `Yoklama işaretlendi: ${ok} başarılı` +
-      (skipped.length > 0 ? `, ${skipped.length} atlandı (kayıtlı değil)` : '') +
-      (failed.length > 0 ? `, ${failed.length} başarısız (konsolu kontrol edin): ${failed.join(', ')}` : ''),
-    id: ({ ok, skipped, failed }) =>
-      `Absensi ditandai: ${ok} berhasil` +
-      (skipped.length > 0 ? `, ${skipped.length} dilewati (tidak terdaftar)` : '') +
-      (failed.length > 0 ? `, ${failed.length} gagal (periksa konsol): ${failed.join(', ')}` : ''),
-    it: ({ ok, skipped, failed }) =>
-      `Presenze registrate: ${ok} riuscite` +
-      (skipped.length > 0 ? `, ${skipped.length} saltate (non iscritti)` : '') +
-      (failed.length > 0 ? `, ${failed.length} fallite (controlla la console): ${failed.join(', ')}` : ''),
-    pl: ({ ok, skipped, failed }) =>
-      `Obecność zaznaczona: ${ok} pomyślnie` +
-      (skipped.length > 0 ? `, pominięto ${skipped.length} (niezapisani)` : '') +
-      (failed.length > 0 ? `, nie powiodło się ${failed.length} (sprawdź konsolę): ${failed.join(', ')}` : ''),
-    pt: ({ ok, skipped, failed }) =>
-      `Presença marcada: ${ok} com sucesso` +
-      (skipped.length > 0 ? `, ${skipped.length} ignorados (não inscritos)` : '') +
-      (failed.length > 0 ? `, ${failed.length} falharam (verifique o console): ${failed.join(', ')}` : '')
-  },
 
 
   gradingReportButton: {
@@ -1553,6 +1421,42 @@ function captureAuthToken() {
 
 
 
+// ÚNICA salida hacia la API de BackOffice. Toda consulta nueva debe usar
+// kodlandFetch en vez de fetch: una petición sin token, o repetida con un token
+// que BackOffice ya rechazó, se asoció con cierres de sesión de los tutores.
+// - Sin token: espera hasta 10 s; si no llega, responde 401 aquí mismo, sin
+//   tocar la red.
+// - Token rechazado (401): no se vuelve a enviar hasta que haya uno distinto.
+let rejectedAuthToken = null;
+
+function hasUsableAuthToken() {
+  return !!authToken && authToken !== rejectedAuthToken;
+}
+
+async function kodlandFetch(url, options = {}) {
+  if (!hasUsableAuthToken()) {
+    captureAuthToken(); // BackOffice pudo haber guardado un token nuevo
+    const deadline = Date.now() + 10000;
+    while (!hasUsableAuthToken() && Date.now() < deadline) {
+      await new Promise(resolve => setTimeout(resolve, 250));
+    }
+  }
+  if (!hasUsableAuthToken()) {
+    console.warn('[Kodland API] Sin token válido: la consulta no se envió. Recarga la página o inicia sesión de nuevo.');
+    return new Response(JSON.stringify({ detail: 'no_token' }), {
+      status: 401, headers: { 'Content-Type': 'application/json' }
+    });
+  }
+  const sentToken = authToken;
+  const response = await fetch(url, {
+    ...options,
+    headers: { ...(options.headers || {}), Authorization: `Bearer ${sentToken}` }
+  });
+  if (response.status === 401) rejectedAuthToken = sentToken;
+  return response;
+}
+
+
 const GROUP_INFO_CACHE_TTL_MS = 10 * 60 * 1000;
 const groupInfoCache = new Map();
 const groupInfoInFlight = new Map();
@@ -1582,12 +1486,12 @@ async function fetchGroupGeneralInfo(groupId, { force = false, _retry = false } 
       };
       if (authToken) headers['Authorization'] = `Bearer ${authToken}`;
 
-      const response = await fetch(apiUrl, { method: 'GET', credentials: 'include', headers });
+      const response = await kodlandFetch(apiUrl, { method: 'GET', credentials: 'include', headers });
 
       if (!response.ok) {
         console.warn(`[Group Info] HTTP ${response.status} fetching general info for group ${groupId}`);
 
-        if (!_retry) {
+        if (!_retry && response.status !== 401 && response.status !== 403) {
           groupInfoInFlight.delete(groupId);
           await new Promise(resolve => setTimeout(resolve, 3000));
           return fetchGroupGeneralInfo(groupId, { force: true, _retry: true });
@@ -1730,7 +1634,7 @@ async function fetchStudentInfo(studentId) {
       }
     }
     
-    const response = await fetch(apiUrl, {
+    const response = await kodlandFetch(apiUrl, {
       method: 'GET',
       credentials: 'include',
       headers: headers
@@ -1781,7 +1685,7 @@ async function fetchHomeworkModulesProgress(studentId, groupId) {
       }
     }
     
-    const response = await fetch(apiUrl, {
+    const response = await kodlandFetch(apiUrl, {
       method: 'GET',
       credentials: 'include',
       headers: headers
@@ -1926,7 +1830,7 @@ async function fetchClassTasksProgress(studentId, lessonId) {
       headers['Authorization'] = `Bearer ${authToken}`;
     }
     
-    const response = await fetch(apiUrl, {
+    const response = await kodlandFetch(apiUrl, {
       method: 'GET',
       credentials: 'include',
       headers: headers
@@ -1966,7 +1870,7 @@ async function fetchHomeworkTasksProgress(studentId, lessonId) {
       headers['Authorization'] = `Bearer ${authToken}`;
     }
     
-    const response = await fetch(apiUrl, {
+    const response = await kodlandFetch(apiUrl, {
       method: 'GET',
       credentials: 'include',
       headers: headers
@@ -3844,7 +3748,7 @@ async function fetchLastPastLessonForGroup(groupId) {
     const headers = { 'Accept': 'application/json', 'Content-Type': 'application/json' };
     if (authToken) headers['Authorization'] = `Bearer ${authToken}`;
 
-    const response = await fetch(apiUrl, { method: 'GET', credentials: 'include', headers });
+    const response = await kodlandFetch(apiUrl, { method: 'GET', credentials: 'include', headers });
     if (!response.ok) return null;
 
     const scheduleData = await response.json();
@@ -3941,7 +3845,7 @@ async function fetchLastLessonForGroup(groupId) {
     const headers = { 'Accept': 'application/json', 'Content-Type': 'application/json' };
     if (authToken) headers['Authorization'] = `Bearer ${authToken}`;
 
-    const response = await fetch(apiUrl, { method: 'GET', credentials: 'include', headers });
+    const response = await kodlandFetch(apiUrl, { method: 'GET', credentials: 'include', headers });
     if (!response.ok) return null;
 
     const scheduleData = await response.json();
@@ -3966,7 +3870,7 @@ async function fetchFirstLessonForGroup(groupId) {
       headers['Authorization'] = `Bearer ${authToken}`;
     }
 
-    const response = await fetch(apiUrl, {
+    const response = await kodlandFetch(apiUrl, {
       method: 'GET',
       credentials: 'include',
       headers: headers
@@ -4407,7 +4311,7 @@ async function fetchWonderLoginLink(studentId) {
       headers['Authorization'] = `Bearer ${authToken}`;
     }
 
-    const response = await fetch(apiUrl, {
+    const response = await kodlandFetch(apiUrl, {
       method: 'GET',
       credentials: 'include',
       headers: headers
@@ -4440,7 +4344,7 @@ async function fetchNearestLessonForGroup(groupId) {
       headers['Authorization'] = `Bearer ${authToken}`;
     }
 
-    const response = await fetch(apiUrl, {
+    const response = await kodlandFetch(apiUrl, {
       method: 'GET',
       credentials: 'include',
       headers: headers
@@ -4485,7 +4389,7 @@ function formatLessonDateForMessage(isoDateStr, language = getMessageLanguage())
 
 function createFullWelcomeMessage({ studentName, courseName, waGroupLink, wonderLoginUrl, username, password, lessonDateInfo }) {
   const settings = getExtensionSettings();
-  const tutorName = settings.tutorName || 'TL Camilo Bermudez';
+  const tutorName = settings.tutorName;
   const language = getMessageLanguage();
 
   const scheduleLine = lessonDateInfo
@@ -4638,7 +4542,7 @@ async function kodlandApiV2(path, { method = 'GET', body } = {}) {
   const headers = { Accept: 'application/json' };
   if (authToken) headers['Authorization'] = `Bearer ${authToken}`;
   if (body !== undefined) headers['Content-Type'] = 'application/json';
-  const response = await fetch(`https://backoffice.kodland.org/api/v2${path}`, {
+  const response = await kodlandFetch(`https://backoffice.kodland.org/api/v2${path}`, {
     method, credentials: 'include', headers,
     body: body !== undefined ? JSON.stringify(body) : undefined
   });
@@ -4651,173 +4555,13 @@ async function kodlandApiV1(path, { method = 'GET', body } = {}) {
   const headers = { Accept: 'application/json' };
   if (authToken) headers['Authorization'] = `Bearer ${authToken}`;
   if (body !== undefined) headers['Content-Type'] = 'application/json';
-  const response = await fetch(`https://backoffice.kodland.org/api/v1${path}`, {
+  const response = await kodlandFetch(`https://backoffice.kodland.org/api/v1${path}`, {
     method, credentials: 'include', headers,
     body: body !== undefined ? JSON.stringify(body) : undefined
   });
   const contentType = response.headers.get('content-type') || '';
   const data = contentType.includes('application/json') ? await response.json().catch(() => null) : null;
   return { ok: response.ok, status: response.status, data };
-}
-
-// ============================================================================
-// Grupos activos del tutor logueado, vía API real (sin scraping): descubierto
-// por un tutor del equipo e incorporado aquí porque resuelve algo que no
-// habíamos logrado por nuestra cuenta ("¿qué grupos tiene este tutor?").
-// Se usa para la sincronización con Google Calendar de abajo; también es la
-// base para portar más adelante "revisar todos mis grupos" y el radar de
-// retención.
-// ============================================================================
-
-function findArrayInResponse(data, preferredKeys) {
-  if (Array.isArray(data)) return data;
-  if (!data || typeof data !== 'object') return [];
-  for (const key of preferredKeys) if (Array.isArray(data[key])) return data[key];
-  return Object.values(data).find(Array.isArray) || [];
-}
-
-function getMyTeacherId() {
-  const saved = localStorage.getItem('kodland_ext_teacher_id');
-  if (saved) return saved;
-  // El token del BO es un JWT: su parte central suele traer el id del usuario.
-  try {
-    const payload = JSON.parse(atob(authToken.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')));
-    const id = payload.user_id || payload.userId || payload.id || payload.sub;
-    if (id && /^\d+$/.test(String(id))) return String(id);
-  } catch (error) {
-    // no es un JWT o no trae el id
-  }
-  return null;
-}
-
-// Lista de grupos ACTIVOS (con próxima lección) del tutor, sin preguntarle
-// nada: el ID de tutor sale del propio token. Si por algo no se puede leer
-// del token, se deja sin resolver (noPrompt=true para los procesos
-// automáticos, que no deben interrumpir al tutor con un prompt()).
-async function fetchMyActiveGroups({ noPrompt = true } = {}) {
-  const teacherId = getMyTeacherId();
-  if (!teacherId) {
-    if (noPrompt) return null;
-    const typed = (prompt(uiText('allGroupsAskTeacherId')) || '').trim();
-    if (!/^\d+$/.test(typed)) return null;
-    localStorage.setItem('kodland_ext_teacher_id', typed);
-    return fetchMyActiveGroups({ noPrompt: true });
-  }
-  const res = await kodlandApiV2(`/student_groups/?page=1&page_size=100&ordering=-id&teacher=${teacherId}`);
-  if (!res.ok) {
-    console.warn('[Grupos] La lista de grupos respondió', res.status);
-    return null;
-  }
-  const groups = findArrayInResponse(res.data, ['results', 'data', 'groups']);
-  if (!groups.length) {
-    if (noPrompt) return [];
-    // El ID detectado probablemente no era el de tutor: se pregunta una vez.
-    localStorage.removeItem('kodland_ext_teacher_id');
-    return fetchMyActiveGroups({ noPrompt: false });
-  }
-  const nextKey = Object.keys(groups[0]).find(k => /next.?lesson/i.test(k));
-  const hasNext = g => !nextKey || (g[nextKey] && g[nextKey] !== '-');
-  return groups.filter(hasNext).map(g => ({ id: g.id, title: g.title || g.name || `#${g.id}` }));
-}
-
-// ============================================================================
-// Sincronización automática con Google Calendar. Cada tutor conecta SU PROPIA
-// cuenta (un script de Google Apps Script que crea una sola vez, ver
-// calendario-google/PASOS.md) — la extensión nunca ve ni pide permisos de
-// Google, solo le manda el horario de sus clases a una URL que el propio
-// tutor pegó en Configuración. A propósito se manda lo mínimo: solo el
-// nombre del grupo y el horario de la clase, nada de alumnos ni de datos
-// personales. Corre sola cada vez que el tutor abre una página de grupo (sin
-// botón), como mucho una vez por hora.
-// ============================================================================
-
-const CALENDAR_SYNC_EVERY_MS = 60 * 60 * 1000;
-const CALENDAR_BATCH_SIZE = 15;
-const CALENDAR_DAYS_AHEAD = 30;
-const CALENDAR_DEFAULT_MINUTES = 60;
-
-async function getCalendarConfig() {
-  const data = await chrome.storage.local.get(['kodland_calendar_url', 'kodland_calendar_key', 'kodland_calendar_last_sync']);
-  let key = data.kodland_calendar_key;
-  if (!key) {
-    key = Array.from(crypto.getRandomValues(new Uint8Array(12)), b => b.toString(16).padStart(2, '0')).join('');
-    await chrome.storage.local.set({ kodland_calendar_key: key });
-  }
-  return { url: data.kodland_calendar_url || '', key, lastSync: data.kodland_calendar_last_sync || null };
-}
-
-async function fetchGroupScheduleForCalendar(groupId) {
-  const res = await kodlandApiV2(`/student_groups/${groupId}/schedule_view/`);
-  return res.ok && Array.isArray(res.data) ? res.data : [];
-}
-
-// Un evento por clase, con SOLO el nombre del grupo como título (sin curso,
-// lección ni enlaces) — lo único que hace falta para que Calendar avise al
-// tutor antes de que empiece. El id es el de Kodland (timetable_id), para que
-// el script de Google no duplique eventos si se sincroniza varias veces.
-async function buildCalendarClasses() {
-  const groups = await fetchMyActiveGroups();
-  if (!groups) return null;
-  const now = Date.now();
-  const from = now - 24 * 3600 * 1000;
-  const to = now + CALENDAR_DAYS_AHEAD * 24 * 3600 * 1000;
-  const classes = [];
-  for (const group of groups) {
-    const schedule = await fetchGroupScheduleForCalendar(group.id);
-    schedule.forEach(lesson => {
-      const start = new Date(lesson.timetable_time).getTime();
-      if (Number.isNaN(start) || start < from || start > to) return;
-      if (/cancel/i.test(String(lesson.timetable_status || ''))) return;
-      const minutes = Number(String(lesson.course_title || '').match(/\[(\d+)\s*min\]/i)?.[1]) || CALENDAR_DEFAULT_MINUTES;
-      classes.push({
-        id: lesson.timetable_id,
-        titulo: group.title,
-        inicio: new Date(start).toISOString(),
-        fin: new Date(start + minutes * 60000).toISOString()
-      });
-    });
-  }
-  return { classes, from, to };
-}
-
-let calendarSyncRunning = false;
-
-async function syncCalendarIfDue() {
-  if (calendarSyncRunning) return;
-  if (!extensionContextAlive()) return;
-  const config = await getCalendarConfig();
-  if (!config.url) return; // el tutor aún no pegó la URL de su script
-  if (!getMyTeacherId()) return; // nunca se le pidió el ID; no interrumpir con un prompt
-  if (config.lastSync && Date.now() - config.lastSync < CALENDAR_SYNC_EVERY_MS) return;
-
-  calendarSyncRunning = true;
-  try {
-    await waitForAuthToken();
-    const built = await buildCalendarClasses();
-    if (!built) return;
-    const { classes, from, to } = built;
-    const send = payload => new Promise((resolve, reject) => {
-      chrome.runtime.sendMessage({ tipo: 'calendar-sync', url: config.url, payload }, result => {
-        if (chrome.runtime.lastError) reject(new Error(chrome.runtime.lastError.message));
-        else if (!result?.ok) reject(new Error(result?.error || 'sin respuesta'));
-        else resolve(result.result);
-      });
-    });
-    const base = { clave: config.key, desde: new Date(from).toISOString(), hasta: new Date(to).toISOString() };
-    const vigentes = classes.map(c => String(c.id));
-    let limitado = false;
-    for (let i = 0; i < classes.length && !limitado; i += CALENDAR_BATCH_SIZE) {
-      const result = await send({ ...base, clases: classes.slice(i, i + CALENDAR_BATCH_SIZE), vigentes });
-      limitado = limitado || !!result?.limitado;
-    }
-    if (!limitado) await send({ ...base, clases: [], limpiar: true, vigentes });
-    await chrome.storage.local.set({ kodland_calendar_last_sync: Date.now() });
-    console.log(`[Calendario] Sincronizadas ${classes.length} clases.`);
-  } catch (error) {
-    console.warn('[Calendario] No se pudo sincronizar:', error.message);
-  } finally {
-    calendarSyncRunning = false;
-  }
 }
 
 function gradingLimpiarInvisibles(s) {
@@ -5464,7 +5208,7 @@ async function fetchGroupReportProgress(groupId) {
   const cached = groupReportProgressCache.get(groupId);
   if (cached && Date.now() - cached.timestamp < 30000) return cached.data;
 
-  const response = await fetch(
+  const response = await kodlandFetch(
     `https://backoffice.kodland.org/api/v2/student_groups/${groupId}/get_students_main_data`,
     {
       method: 'GET',
@@ -5831,8 +5575,15 @@ table.calif tr.total td{font-weight:800; background:#fbfdf5; border-top:2px soli
 .sello-caja{width:108px; height:108px; margin:0 auto; border:2px dashed #c4c8b4; border-radius:50%;
   display:flex; align-items:center; justify-content:center; color:#bcc0ac; font-size:9px;
   letter-spacing:.08em; font-weight:700; text-transform:uppercase; text-align:center; line-height:1.3;}
+/* La hoja se declara acá (tamaño y márgenes) para no depender del papel ni de los
+   márgenes de la impresora: sin esto, con papel Carta cada .pagina de 297mm no
+   cabía en la hoja y dejaba otra casi en blanco detrás (las pares). Los márgenes
+   van en @page y no en .pagina para que también los tengan las hojas en las que
+   continúa una sección larga. 297 - 14 - 16 = 267mm útiles; queda 1mm de holgura. */
+@page{size:A4; margin:14mm 13mm 16mm;}
 @media print{
   * { -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
+  .pagina{width:auto; min-height:266mm; padding:0;}
 }
 `;
 
@@ -6533,7 +6284,27 @@ function createStudentReportButton(container, studentId, studentData, parentPhon
   return button;
 }
 
-function showStudentReportModal(studentId, studentData, parentPhone) {
+// Anota que se generó el reporte y se abrió WhatsApp con el mensaje (solo en este
+// navegador). «general» incluye todos los módulos. No prueba que se haya enviado.
+function moduleReportsUsed(groupId = extractGroupId()) {
+  try {
+    return JSON.parse(localStorage.getItem(`kodland_module_reports_${groupId}`) || '{}') || {};
+  } catch (error) {
+    return {};
+  }
+}
+
+function markModuleReportUsed(studentId, selectedModule) {
+  try {
+    const used = moduleReportsUsed();
+    used[studentId] = { ...used[studentId], [selectedModule == null ? 'general' : Number(selectedModule)]: Date.now() };
+    localStorage.setItem(`kodland_module_reports_${extractGroupId()}`, JSON.stringify(used));
+  } catch (error) {
+    console.warn('[PDF Report] No se pudo anotar el uso del reporte:', error);
+  }
+}
+
+function showStudentReportModal(studentId, studentData, parentPhone, preselectedModule = null) {
   document.getElementById('kodland-student-report-modal')?.remove();
   const modal = document.createElement('div');
   modal.id = 'kodland-student-report-modal';
@@ -6715,6 +6486,7 @@ function showStudentReportModal(studentId, studentData, parentPhone) {
           moduleName: selected ? ` · M${selected.numero}: ${selected.titulo}` : ''
         });
         whatsappWindow.location.href = `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
+        markModuleReportUsed(studentId, selectedModule);
       }
     } catch (error) {
       console.error('[PDF Report] Error generando el reporte:', error);
@@ -6747,6 +6519,7 @@ function showStudentReportModal(studentId, studentData, parentPhone) {
     moduleSelect.innerHTML = data.report.modules.map(module =>
       `<option value="${Number(module.numero)}">M${Number(module.numero)} · ${escapeHtml(module.titulo)}</option>`
     ).join('');
+    if (data.report.modules.some(module => Number(module.numero) === Number(preselectedModule))) moduleSelect.value = String(preselectedModule);
     status.textContent = uiText('pdfReportStatusReady', data.report.modules.length) + (data.report.whatsappPhone ? '' : uiText('pdfReportNoPhoneNote'));
     controls.hidden = false;
     pythonGeneralButton.disabled = false;
@@ -7235,7 +7008,7 @@ function displayStudentInfo(container, studentData, studentId) {
         headers['Authorization'] = `Bearer ${authToken}`;
       }
       
-      const response = await fetch(apiUrl, {
+      const response = await kodlandFetch(apiUrl, {
         method: 'GET',
         credentials: 'include',
         headers: headers
@@ -7496,17 +7269,6 @@ function displayStudentInfo(container, studentData, studentId) {
   console.log(`[Group Students Info] Created buttons for student ${studentId} (Parent: ${parentName}, Phone: ${parentPhone})`);
 }
 
-
-// true si el content script sigue conectado a la extensión (si la extensión
-// se recargó mientras esta pestaña ya estaba abierta, leer chrome.runtime.id
-// lanza "Extension context invalidated" en vez de devolver algo).
-function extensionContextAlive() {
-  try {
-    return !!chrome.runtime?.id;
-  } catch (error) {
-    return false;
-  }
-}
 
 async function waitForAuthToken(maxWaitTime = 10000) {
   const startTime = Date.now();
@@ -8605,13 +8367,14 @@ function renderTemplate(template, vars) {
 const DEFAULT_KODLAND_SETTINGS = {
   showExportContacts: true,
   showWaGroupLink: true,
-  showAttendance: true,
+  showRetentionPanel: true,
   showAbsenceButton: true,
   showTaskReportButton: true,
   showRecordingButton: true,
   showGroupGradingReport: true,
   showBroadcastButtons: true,
-  tutorName: 'TL Camilo Bermudez',
+  // tutorName no se guarda aquí: sale del perfil de BackOffice (ver getTutorName)
+  tutorNames: {}, // solo si el tutor escribió otro nombre a mano: { [id de usuario]: nombre }
 
   messageLanguage: 'auto',
   welcomeTemplate: DEFAULT_WELCOME_TEMPLATE,
@@ -8631,12 +8394,73 @@ const DEFAULT_KODLAND_SETTINGS = {
 function getExtensionSettings() {
   try {
     const raw = localStorage.getItem('kodland_ext_settings');
-    if (!raw) return { ...DEFAULT_KODLAND_SETTINGS };
-    return { ...DEFAULT_KODLAND_SETTINGS, ...JSON.parse(raw) };
+    const settings = { ...DEFAULT_KODLAND_SETTINGS, ...(raw ? JSON.parse(raw) : {}) };
+    return { ...settings, tutorName: getTutorName(settings) };
   } catch (error) {
     console.warn('[Settings] Error reading settings, using defaults:', error);
-    return { ...DEFAULT_KODLAND_SETTINGS };
+    return { ...DEFAULT_KODLAND_SETTINGS, tutorName: getTutorName(DEFAULT_KODLAND_SETTINGS) };
   }
+}
+
+// ---- Nombre del tutor: sale de la sesión y del perfil de BackOffice, no de los ajustes.
+// El token dice quién inició sesión, pero con el apellido primero («Beltran Sneider»);
+// el perfil trae nombre y apellido por separado, así que se prefiere ese.
+const TUTOR_PROFILE_KEY = 'kodland_tutor_profile';
+const TUTOR_PROFILE_TTL_MS = 24 * 3600 * 1000;
+
+function getSessionUser() {
+  try {
+    const part = authToken.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+    const bytes = Uint8Array.from(atob(part), c => c.charCodeAt(0));
+    const data = JSON.parse(new TextDecoder().decode(bytes));
+    return data.user_id ? { id: String(data.user_id), name: String(data.fullname || '').trim() } : null;
+  } catch (error) {
+    return null;
+  }
+}
+
+function readTutorProfile(userId) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(TUTOR_PROFILE_KEY) || 'null');
+    return saved && saved.id === userId ? saved : null;
+  } catch (error) {
+    return null;
+  }
+}
+
+function getDetectedTutorName() {
+  const user = getSessionUser();
+  if (user) return readTutorProfile(user.id)?.name || user.name;
+  return getGroupTeacherName(extractGroupId()) || '';
+}
+
+// Va atado al usuario conectado: si en el mismo navegador entra otro tutor, firma él.
+function getTutorName(settings) {
+  const user = getSessionUser();
+  return (user && settings.tutorNames?.[user.id]) || getDetectedTutorName();
+}
+
+// Solo se guarda un nombre escrito a mano; el detectado nunca, para que siga al perfil.
+function nextTutorNames(settings, typed) {
+  const names = { ...(settings.tutorNames || {}) };
+  const user = getSessionUser();
+  if (!user || typed === settings.tutorName) return names;
+  if (typed && typed !== getDetectedTutorName()) names[user.id] = typed;
+  else delete names[user.id];
+  return names;
+}
+
+async function loadTutorProfile() {
+  const user = getSessionUser();
+  if (!user) return;
+  const saved = readTutorProfile(user.id);
+  if (saved && Date.now() - saved.at < TUTOR_PROFILE_TTL_MS) return;
+  const response = await kodlandFetch(`https://backoffice.kodland.org/api/v2/teachers/${user.id}/get_general_info_for_teacher_backoffice_page/`);
+  // 404: quien inició sesión no es tutor (un TL, por ejemplo); queda el nombre de la sesión
+  if (!response.ok && response.status !== 404) return;
+  const data = response.ok ? await response.json() : {};
+  const name = [data.first_name, data.last_name].map(x => String(x || '').trim()).filter(Boolean).join(' ');
+  localStorage.setItem(TUTOR_PROFILE_KEY, JSON.stringify({ id: user.id, name, at: Date.now() }));
 }
 
 function saveExtensionSettings(settings) {
@@ -8731,8 +8555,8 @@ function openSettingsModal() {
           <span id="kodland-setting-walink-label">${escapeHtml(uiTextForLanguage('settingShowWaLink', currentLanguage))}</span>
         </label>
         <label style="${checkboxRow}">
-          <input type="checkbox" id="kodland-setting-attendance" ${settings.showAttendance ? 'checked' : ''}/>
-          <span id="kodland-setting-attendance-label">${escapeHtml(uiTextForLanguage('settingShowAttendance', currentLanguage))}</span>
+          <input type="checkbox" id="kodland-setting-retention" ${settings.showRetentionPanel ? 'checked' : ''}/>
+          <span>${currentLanguage === 'es' ? 'Mostrar retención del grupo (periodos y ventanas)' : 'Show group retention (periods and windows)'}</span>
         </label>
         <label style="${checkboxRow}">
           <input type="checkbox" id="kodland-setting-absence" ${settings.showAbsenceButton ? 'checked' : ''}/>
@@ -8760,21 +8584,13 @@ function openSettingsModal() {
 
         <label id="kodland-setting-tutorname-label" style="${labelStyle}">${escapeHtml(uiTextForLanguage('settingTutorName', currentLanguage))}</label>
         <input type="text" id="kodland-setting-tutorname" value="${escapeHtml(settings.tutorName)}" style="${fieldStyle}"/>
+        <p id="kodland-setting-tutorname-help" style="font-size:11px; color:#888; line-height:1.6; margin:-12px 0 20px;">${escapeHtml(uiTextForLanguage('settingTutorNameHelp', currentLanguage))}</p>
 
         <label id="kodland-setting-groq-label" style="${labelStyle}">${escapeHtml(uiTextForLanguage('settingGroqApiKey', currentLanguage))}</label>
         <input type="text" id="kodland-setting-groq" value="${escapeHtml(settings.groqApiKey)}" placeholder="gsk_..." style="${fieldStyle}"/>
         <p id="kodland-setting-groq-help" style="font-size:11px; color:#888; line-height:1.6; margin:-12px 0 20px;">
           ${uiTextForLanguage('settingGroqApiKeyHelp', currentLanguage)}
         </p>
-
-        <label id="kodland-setting-calendar-title" style="${labelStyle}">${escapeHtml(uiTextForLanguage('settingCalendarTitle', currentLanguage))}</label>
-        <p id="kodland-setting-calendar-help" style="font-size:11px; color:#888; line-height:1.6; margin:0 0 10px;">
-          ${uiTextForLanguage('settingCalendarHelp', currentLanguage)}
-        </p>
-        <label id="kodland-setting-calendar-url-label" style="${labelStyle}">${escapeHtml(uiTextForLanguage('settingCalendarUrl', currentLanguage))}</label>
-        <input type="text" id="kodland-setting-calendar-url" placeholder="https://script.google.com/macros/s/.../exec" style="${fieldStyle}"/>
-        <label id="kodland-setting-calendar-key-label" style="${labelStyle}">${escapeHtml(uiTextForLanguage('settingCalendarKey', currentLanguage))}</label>
-        <input type="text" id="kodland-setting-calendar-key" readonly value="…" style="${fieldStyle} font-family:monospace;"/>
 
         <hr style="border-color:#333; margin: 16px 0;"/>
         <p id="kodland-instructions-text" style="font-size:12px; color:#999; margin-bottom:16px;">
@@ -8790,12 +8606,6 @@ function openSettingsModal() {
 
   document.body.appendChild(modal);
 
-  getCalendarConfig().then(config => {
-    if (!document.body.contains(modal)) return;
-    modal.querySelector('#kodland-setting-calendar-url').value = config.url;
-    modal.querySelector('#kodland-setting-calendar-key').value = config.key;
-  });
-
   modal.querySelector('.kodland-modal-close').addEventListener('click', () => modal.remove());
   modal.addEventListener('click', (e) => {
     if (e.target === modal) modal.remove();
@@ -8810,7 +8620,6 @@ function openSettingsModal() {
     modal.querySelector('.kodland-modal-header h2').textContent = uiTextForLanguage('settingsTitle', previewLanguage);
     modal.querySelector('#kodland-setting-export-label').textContent = uiTextForLanguage('settingShowExport', previewLanguage);
     modal.querySelector('#kodland-setting-walink-label').textContent = uiTextForLanguage('settingShowWaLink', previewLanguage);
-    modal.querySelector('#kodland-setting-attendance-label').textContent = uiTextForLanguage('settingShowAttendance', previewLanguage);
     modal.querySelector('#kodland-setting-absence-label').textContent = uiTextForLanguage('settingShowAbsence', previewLanguage);
     modal.querySelector('#kodland-setting-taskreport-label').textContent = uiTextForLanguage('settingShowTaskReport', previewLanguage);
     modal.querySelector('#kodland-setting-recording-label').textContent = uiTextForLanguage('settingShowRecording', previewLanguage);
@@ -8818,12 +8627,9 @@ function openSettingsModal() {
     modal.querySelector('#kodland-setting-broadcast-label').textContent = uiTextForLanguage('settingShowBroadcast', previewLanguage);
     modal.querySelector('#kodland-setting-language-label').textContent = uiTextForLanguage('settingLanguage', previewLanguage);
     modal.querySelector('#kodland-setting-tutorname-label').textContent = uiTextForLanguage('settingTutorName', previewLanguage);
+    modal.querySelector('#kodland-setting-tutorname-help').textContent = uiTextForLanguage('settingTutorNameHelp', previewLanguage);
     modal.querySelector('#kodland-setting-groq-label').textContent = uiTextForLanguage('settingGroqApiKey', previewLanguage);
     modal.querySelector('#kodland-setting-groq-help').innerHTML = uiTextForLanguage('settingGroqApiKeyHelp', previewLanguage);
-    modal.querySelector('#kodland-setting-calendar-title').textContent = uiTextForLanguage('settingCalendarTitle', previewLanguage);
-    modal.querySelector('#kodland-setting-calendar-help').innerHTML = uiTextForLanguage('settingCalendarHelp', previewLanguage);
-    modal.querySelector('#kodland-setting-calendar-url-label').textContent = uiTextForLanguage('settingCalendarUrl', previewLanguage);
-    modal.querySelector('#kodland-setting-calendar-key-label').textContent = uiTextForLanguage('settingCalendarKey', previewLanguage);
     modal.querySelector('#kodland-instructions-text').textContent = uiTextForLanguage('settingsTemplatesHelp', previewLanguage);
     modal.querySelector('#kodland-settings-save').textContent = uiTextForLanguage('settingsSave', previewLanguage);
 
@@ -8857,14 +8663,14 @@ function openSettingsModal() {
     const newSettings = {
       showExportContacts: modal.querySelector('#kodland-setting-export').checked,
       showWaGroupLink: modal.querySelector('#kodland-setting-walink').checked,
-      showAttendance: modal.querySelector('#kodland-setting-attendance').checked,
+      showRetentionPanel: modal.querySelector('#kodland-setting-retention').checked,
       showAbsenceButton: modal.querySelector('#kodland-setting-absence').checked,
       showTaskReportButton: modal.querySelector('#kodland-setting-taskreport').checked,
       showRecordingButton: modal.querySelector('#kodland-setting-recording').checked,
       showGroupGradingReport: modal.querySelector('#kodland-setting-gradingreport').checked,
       showBroadcastButtons: modal.querySelector('#kodland-setting-broadcast').checked,
       messageLanguage: rawLanguage,
-      tutorName: modal.querySelector('#kodland-setting-tutorname').value.trim() || DEFAULT_KODLAND_SETTINGS.tutorName,
+      tutorNames: nextTutorNames(settings, modal.querySelector('#kodland-setting-tutorname').value.trim()),
       groqApiKey: modal.querySelector('#kodland-setting-groq').value.trim(),
       groqModel: DEFAULT_KODLAND_SETTINGS.groqModel,
       welcomeTemplate: modal.querySelector('#kodland-setting-welcome-template').value.trim() || DEFAULT_WELCOME_TEMPLATE,
@@ -8879,7 +8685,6 @@ function openSettingsModal() {
       pdfReportTemplate: modal.querySelector('#kodland-setting-pdf-report-template').value.trim() || DEFAULT_PDF_REPORT_TEMPLATE
     };
     saveExtensionSettings(newSettings);
-    chrome.storage.local.set({ kodland_calendar_url: modal.querySelector('#kodland-setting-calendar-url').value.trim() });
     modal.remove();
     setTimeout(() => {
       try {
@@ -9038,205 +8843,6 @@ function injectWhatsAppGroupLinkButton() {
   if (groupId) {
     fetchGroupGeneralInfo(groupId).then(() => refreshLabel());
   }
-}
-
-
-
-
-function findCurrentLessonChipForStudent(studentContainer, lessonId) {
-  if (!lessonId) return null;
-  const selector = `.v-chip.lesson-${lessonId}`;
-  let el = studentContainer;
-  let lastGood = null;
-  for (let i = 0; i < 8 && el; i++) {
-    const chips = el.querySelectorAll(selector);
-    if (chips.length === 1) {
-      lastGood = chips[0];
-    } else if (chips.length > 1) {
-      break;
-    }
-    el = el.parentElement;
-  }
-  return lastGood;
-}
-
-
-function simulateLeftClick(el) {
-  const rect = el.getBoundingClientRect();
-  const x = rect.left + rect.width / 2;
-  const y = rect.top + rect.height / 2;
-
-  ['mousedown', 'mouseup', 'click'].forEach(type => {
-    const evt = new MouseEvent(type, {
-      bubbles: true,
-      cancelable: true,
-      view: window,
-      button: 0,
-      clientX: x,
-      clientY: y
-    });
-    el.dispatchEvent(evt);
-  });
-}
-
-function simulateRightClick(el) {
-  const rect = el.getBoundingClientRect();
-  const x = rect.left + rect.width / 2;
-  const y = rect.top + rect.height / 2;
-  const evt = new MouseEvent('contextmenu', {
-    bubbles: true,
-    cancelable: true,
-    view: window,
-    button: 2,
-    clientX: x,
-    clientY: y
-  });
-  el.dispatchEvent(evt);
-}
-
-
-function clickAttendanceOption(statusClass, timeoutMs = 1200) {
-  return new Promise((resolve) => {
-    const start = Date.now();
-    function check() {
-      const tooltip = document.querySelector('.custom-tooltip');
-      if (tooltip) {
-        const btn = tooltip.querySelector(`.${statusClass}`);
-        if (btn) {
-          btn.click();
-          resolve(true);
-          return;
-        }
-      }
-      if (Date.now() - start > timeoutMs) {
-        resolve(false);
-        return;
-      }
-      requestAnimationFrame(check);
-    }
-    check();
-  });
-}
-
-
-function isStudentEnrolled(studentContainer) {
-  let el = studentContainer;
-  let lastGood = null;
-  for (let i = 0; i < 8 && el; i++) {
-    const chips = el.querySelectorAll('.v-chip.status');
-    if (chips.length === 1) {
-      lastGood = chips[0];
-    } else if (chips.length > 1) {
-      break;
-    }
-    el = el.parentElement;
-  }
-
-  if (!lastGood) return true;
-  return lastGood.classList.contains('text-success') || !!lastGood.querySelector('.ri-check-line');
-}
-
-
-async function markAttendanceForAllStudents(statusClass) {
-  const students = findStudentElements();
-
-
-  const highlightedChips = Array.from(document.querySelectorAll('.v-chip.highlight'));
-
-  console.log(`[Attendance] ${students.length} estudiantes encontrados, ${highlightedChips.length} chips resaltados encontrados`);
-
-  if (highlightedChips.length === 0) {
-    alert(uiText('attendanceNoChips'));
-    return { ok: [], failed: [], skipped: [] };
-  }
-
-
-  const getY = (el) => el.getBoundingClientRect().top + window.scrollY;
-
-  const sortedStudents = [...students].sort((a, b) => getY(a.container) - getY(b.container));
-  const sortedChips = [...highlightedChips].sort((a, b) => getY(a) - getY(b));
-
-  if (sortedStudents.length !== sortedChips.length) {
-    console.warn(`[Attendance] ⚠️ La cantidad de estudiantes (${sortedStudents.length}) no coincide con la cantidad de chips (${sortedChips.length}). Puede haber desalineación - revisa los resultados con cuidado.`);
-  }
-
-  const results = { ok: [], failed: [], skipped: [] };
-
-  for (let i = 0; i < sortedStudents.length; i++) {
-    const student = sortedStudents[i];
-
-    if (!isStudentEnrolled(student.container)) {
-      console.log(`[Attendance] ⏭️ ${student.name} no está inscrito, se omite`);
-      results.skipped.push(student.name);
-      continue;
-    }
-
-    const chip = sortedChips[i];
-    if (!chip) {
-      console.warn(`[Attendance] ⚠️ No hay chip emparejado para ${student.name} (fila ${i})`);
-      results.failed.push(student.name);
-      continue;
-    }
-
-
-    const rightClickTarget = chip;
-
-    simulateRightClick(rightClickTarget);
-    const clicked = await clickAttendanceOption(statusClass);
-
-    if (clicked) {
-      console.log(`[Attendance] ✅ ${student.name} marcado`);
-      results.ok.push(student.name);
-    } else {
-      console.warn(`[Attendance] ⚠️ No se pudo marcar a ${student.name} (no apareció el menú)`);
-      results.failed.push(student.name);
-    }
-
-
-    await new Promise(r => setTimeout(r, 400));
-  }
-
-  return results;
-}
-
-
-function injectTakeAttendanceButton() {
-  if (!isGroupPage()) return;
-  if (!getExtensionSettings().showAttendance) return;
-  if (document.getElementById('kodland-attendance-button')) return;
-
-  const button = document.createElement('button');
-  button.id = 'kodland-attendance-button';
-  button.className = 'kodland-toolbar-btn kodland-attendance-btn';
-  button.innerHTML = escapeHtml(uiText('attendanceButton'));
-  button.setAttribute('title', uiText('attendanceTooltip'));
-
-  button.addEventListener('click', async (e) => {
-    e.preventDefault();
-    e.stopPropagation();
-
-    const confirmed = confirm(uiText('attendanceConfirm'));
-    if (!confirmed) return;
-
-    button.disabled = true;
-    button.innerHTML = escapeHtml(uiText('attendanceMarking'));
-
-    const results = await markAttendanceForAllStudents('btn-green');
-
-    button.disabled = false;
-    button.innerHTML = escapeHtml(uiText('attendanceButton'));
-
-    const summary = uiText('attendanceSummary', {
-      ok: results.ok.length,
-      skipped: results.skipped,
-      failed: results.failed
-    });
-    console.log(`[Attendance] ${summary}`);
-    alert(summary);
-  });
-
-  getOrCreateToolbar().appendChild(button);
-  console.log('[Group Students Info] ✅ Botón "Tomar asistencia" inyectado');
 }
 
 
@@ -9578,6 +9184,18 @@ function watchForScheduleModal() {
 
 watchForScheduleModal();
 
+// Anota cuándo se usó cada aviso en este grupo (solo en este navegador). El
+// panel de retención lo muestra antes de la primera clase. No prueba que el
+// mensaje se haya enviado: el tutor lo envía a mano en WhatsApp.
+function markBroadcastUsed(buttonId) {
+  try {
+    const key = `kodland_broadcast_used_${extractGroupId()}`;
+    localStorage.setItem(key, JSON.stringify({ ...JSON.parse(localStorage.getItem(key) || '{}'), [buttonId]: Date.now() }));
+  } catch (error) {
+    console.warn('[Broadcast] No se pudo anotar el uso del aviso:', error);
+  }
+}
+
 function injectBroadcastButtons() {
   if (!isGroupPage()) return;
   if (!getExtensionSettings().showBroadcastButtons) return;
@@ -9609,6 +9227,7 @@ function injectBroadcastButtons() {
       button.disabled = true;
       try {
         await cfg.handler();
+        markBroadcastUsed(cfg.id);
       } catch (error) {
         console.error(`[Broadcast] Error en ${cfg.id}:`, error);
         alert(uiText('broadcastGenericError'));
@@ -9637,7 +9256,11 @@ function initGroupStudentsInfo() {
 
   const initialGroupId = extractGroupId();
   if (initialGroupId) {
-    fetchGroupGeneralInfo(initialGroupId);
+    // Va después de la info del grupo porque esa consulta ya espera a que haya token
+    fetchGroupGeneralInfo(initialGroupId)
+      .catch(() => null)
+      .then(loadTutorProfile)
+      .catch(error => console.warn('[Settings] No se pudo leer el perfil del tutor:', error));
   }
   
 
@@ -9664,15 +9287,6 @@ function initGroupStudentsInfo() {
 
   safeInject('wa group link', injectWhatsAppGroupLinkButton);
 
-
-  safeInject('attendance', injectTakeAttendanceButton);
-
-
-  // Sincronización con Google Calendar: automática, sin botón, con su propio
-  // límite de una vez por hora (ver syncCalendarIfDue). No hace nada hasta
-  // que el tutor pega la URL de su script en Configuración.
-  safeInject('calendar sync', () => { syncCalendarIfDue(); });
-  
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {

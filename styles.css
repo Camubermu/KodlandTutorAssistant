@@ -106,15 +106,6 @@
 }
 
 
-.kodland-attendance-btn {
-  background: linear-gradient(135deg, #4caf50 0%, #2e7d32 100%);
-}
-
-.kodland-attendance-btn:hover {
-  background: linear-gradient(135deg, #43a047 0%, #1b5e20 100%);
-}
-
-
 .kodland-grading-report-btn {
   background: linear-gradient(135deg, #7e57c2 0%, #4527a0 100%);
 }
@@ -923,3 +914,54 @@
   color: #25D366;
 }
 
+
+
+/* Panel de retención (retention-panel.js) */
+#kodland-retention-modal { z-index: 2147483647; } /* por encima de los botones de cada estudiante */
+#kodland-retention-button[data-level="urgent"] { background: #c62828; box-shadow: none; }
+#kodland-retention-button[data-level="watch"] { background: #b45309; box-shadow: none; }
+#kodland-retention-button[data-level="ok"] { background: #2e7d32; box-shadow: none; }
+
+/* La fila del estudiante mide 90px y debe coincidir con la de sus clases, que
+   BackOffice dibuja en otra columna: la marca flota y nunca cambia ese alto. */
+.actions:has(> .kodland-ret-chip) { position: relative; }
+.kodland-ret-chip {
+  position: absolute;
+  top: 5px;
+  right: 3px;
+  z-index: 1;
+  padding: 2px 6px;
+  border: 0;
+  border-radius: 6px;
+  font: 700 11px/1.4 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+  background: #e5e7eb;
+  color: #374151;
+}
+.kodland-ret-chip.kodland-ret-urgent, .kodland-ret-chip.kodland-ret-lost { background: #c62828; color: #fff; }
+.kodland-ret-chip.kodland-ret-watch { background: #fcd34d; color: #5f3200; }
+.kodland-ret-chip.kodland-ret-ok { background: #d5eedb; color: #1e5e2b; }
+
+.kodland-ret-facts { margin: 0 0 12px; padding-left: 20px; line-height: 1.6; }
+.kodland-ret-scroll { overflow-x: auto; margin: 12px 0; }
+.kodland-ret-table { width: 100%; min-width: 860px; border-collapse: collapse; font-size: 13px; }
+.kodland-ret-table th { text-align: left; padding: 8px 10px; border-bottom: 2px solid #e5e7eb; color: #4b5563; }
+.kodland-ret-table td { padding: 10px; border-bottom: 1px solid #e5e7eb; vertical-align: top; line-height: 1.45; }
+.kodland-ret-table tr.kodland-ret-urgent td, .kodland-ret-table tr.kodland-ret-lost td { background: #fef5f5; }
+.kodland-ret-table tr.kodland-ret-watch td { background: #fffbeb; }
+.kodland-ret-table tr.kodland-ret-none td { color: #6b7280; }
+.kodland-ret-write { margin-top: 6px; padding: 5px 10px; border: 0; border-radius: 6px; background: #128C7E; color: #fff; font-size: 12px; cursor: pointer; }
+.kodland-ret-balance { margin: 0 0 14px; padding: 12px 14px; border-radius: 8px; background: #fde8e8; color: #7a1616; }
+.kodland-ret-balance ul { margin: 6px 0; padding-left: 20px; }
+.kodland-ret-balance p { margin: 0 0 4px; }
+.kodland-ret-balance li { margin: 6px 0; }
+.kodland-ret-balance .kodland-ret-copy { margin: 0 0 0 6px; }
+.kodland-ret-evals { margin: 0 0 14px; padding: 12px 14px; border: 1px solid #e5e7eb; border-radius: 8px; }
+.kodland-ret-evals ul { margin: 6px 0 0; padding-left: 20px; }
+.kodland-ret-evals li { margin: 6px 0; line-height: 1.45; }
+.kodland-ret-evals p { margin: 6px 0 0; }
+.kodland-ret-ev-claim { color: #1e5e2b; }
+.kodland-ret-quote { margin-top: 2px; font-size: 13px; color: #4b5563; }
+.kodland-ret-early { border-color: #b9c7f5; background: #f5f7ff; }
+.kodland-ret-steps { list-style: none; padding-left: 0 !important; }
